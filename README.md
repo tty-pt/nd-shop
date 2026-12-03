@@ -26,7 +26,7 @@ also have been silently dropped from the OpenBSD package: `tty-pt/ci` builds the
 packing list from `find usr -type f`, which never lists a symlink, so the package
 would have shipped the library under one name and asked the loader for another.
 
-Also packaged for deb, apk, rpm, brew and openbsd from a `v*` tag.
+Also packaged across all 9 platforms (`deb`, `apk`, `rpm`, `pacman`, `brew`, `openbsd`, `winget` + Scoop, `android-lib`, and `ios-lib` + SwiftPM XCFramework) from a `v*` tag.
 
 It installs no header: `do_shop`/`do_buy`/`do_sell` are command entry points the
 engine reaches by name, and the one thing it offers other modules —

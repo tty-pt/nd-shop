@@ -1,1 +1,1 @@
-CFLAGS-libnd-shop-o := -fPIC
+CFLAGS-libnd-shop-o += ${CFLAGS-LIB}
